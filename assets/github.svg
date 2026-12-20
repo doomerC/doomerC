@@ -18,7 +18,7 @@
   </linearGradient>
   
 </defs>
-<style>.hot{animation:pulse 5s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.65}50%{opacity:1}}</style>
+<style>.hot{animation:pulse 4.2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}</style>
 <rect x="1" y="1" width="878" height="266" rx="18" fill="url(#bg)"/>
 <rect x="1" y="1" width="878" height="266" rx="18" fill="url(#dots)" opacity=".38"/>
 <rect x="1.5" y="1.5" width="877" height="265" rx="17.5" stroke="#2c1616" stroke-width="1"/>
