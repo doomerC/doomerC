@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="332" viewBox="0 0 880 332" fill="none" role="img" aria-label="About Nada Bennour">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d0909"/><stop offset=".55" stop-color="#070505"/><stop offset="1" stop-color="#030202"/>
+  </linearGradient>
+  <radialGradient id="glowR" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#ff2a1f" stop-opacity=".34"/>
+    <stop offset=".5" stop-color="#ff2a1f" stop-opacity=".11"/>
+    <stop offset="1" stop-color="#ff2a1f" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1" fill="#3d1b1b" opacity=".5"/>
+  </pattern>
+  <filter id="blur8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="blur2" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff5a4f"/><stop offset=".55" stop-color="#e22b24"/><stop offset="1" stop-color="#7f1616"/>
+  </linearGradient>
+  
+</defs>
+
+<rect x="1" y="1" width="878" height="330" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="878" height="330" rx="18" fill="url(#dots)" opacity=".38"/>
+<rect x="1.5" y="1.5" width="877" height="329" rx="17.5" stroke="#2c1616" stroke-width="1"/>
+<circle cx="90" cy="70" r="220" fill="url(#glowR)" opacity=".5"/><rect x="42" y="34" width="10" height="10" rx="1.5" fill="#ff3b30" opacity=".8" filter="url(#blur2)"/>
+<rect x="42" y="34" width="10" height="10" rx="1.5" fill="#ff3b30"/>
+<text x="64" y="45.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="22" font-weight="700" fill="#fff7f7">about</text>
+<text x="151" y="44.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#6d5858">git log --graph --oneline</text><line x1="66" y1="106" x2="66" y2="281" stroke="#3b1c1c" stroke-width="1.5"/><circle cx="66" cy="106" r="9" stroke="#ff3b30" stroke-opacity=".35" stroke-width="1.2"/><circle cx="66" cy="106" r="5" fill="#ff3b30"/><text x="88" y="110" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#c06860">9f3c2a1</text><text x="152" y="110" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#ff3b30">(HEAD -&gt; main)</text><text x="278" y="110" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13.5" fill="#ecdcdc">shipping GridUp — social energy platform · React + Vite</text><text x="836" y="110" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" fill="#6d5858">Dec 2026</text><circle cx="66" cy="141" r="4.2" fill="#ff3b30"/><text x="88" y="145" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#c06860">c71e4b0</text><text x="152" y="145" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13.5" fill="#ecdcdc">built miniSOC — lightweight SSH/HTTP log supervision tool</text><text x="836" y="145" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" fill="#6d5858">Nov 2026</text><circle cx="66" cy="176" r="4.2" fill="#ff3b30"/><text x="88" y="180" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#c06860">a84d2f9</text><text x="152" y="180" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13.5" fill="#ecdcdc">built magic-items — a store where imagination becomes reality</text><text x="836" y="180" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" fill="#6d5858">Jul 2026</text><circle cx="66" cy="211" r="4.2" fill="#ff3b30"/><text x="88" y="215" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#c06860">e2b7c63</text><text x="152" y="215" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13.5" fill="#ecdcdc">exploring cybersecurity — fundamentals &amp; hands-on labs</text><text x="836" y="215" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" fill="#6d5858">2025</text><circle cx="66" cy="246" r="4.2" fill="#ff3b30"/><text x="88" y="250" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#c06860">b5f1a08</text><text x="152" y="250" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13.5" fill="#ecdcdc">learning by building — computer science &amp; software development</text><text x="836" y="250" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" fill="#6d5858">2024</text><circle cx="66" cy="281" r="4.2" fill="#ff3b30"/><text x="88" y="285" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#c06860">0d9e7c4</text><text x="152" y="285" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13.5" fill="#ecdcdc">init: first lines of code — HTML, CSS &amp; curiosity</text><text x="836" y="285" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" fill="#6d5858">2023</text>
+</svg>

@@ -1,24 +1,39 @@
-Hi, I'm Nada Bennour 👋
-🎓 Licence student in Génie Logistique et Systèmes d'Information at Institut International de Technologie (IIT), Sfax.
+<!-- Contribution-square profile README for Nada Bennour (@doomerC) -->
+<p align="center">
+  <img src="assets/hero.svg" alt="Nada Bennour — Cybersecurity & software development student" width="100%">
+</p>
 
-I'm interested in Cybersecurity, Computer Science, and Software Development. I'm currently learning, exploring new technologies, and working on projects in cybersecurity and different areas of computer science.
+<p align="center">
+  <img src="assets/about.svg" alt="About Nada Bennour — timeline" width="100%">
+</p>
 
-This GitHub is where I share my projects, experiments, and things I learn along the way.
-About Me
-- 🎓 Studying Logistics Engineering and Information Systems
-- 🔐 Interested in Cybersecurity
-- 💻 Exploring Computer Science and Software Development
-- 🚀 Learning by building projects and experimenting
-- 📂 Sharing my work and learning journey here
-Skills & Technologies
-- Programming & Web: HTML, CSS, JavaScript, PHP
-- Databases: SQL
-- Design & Tools: Figma, Blender
-- Cybersecurity: Fundamental concepts and hands-on learning
-Projects
-I'm currently working on projects related to cybersecurity and computer science. I'll be sharing my work, experiments, and progress here as I continue learning.
-Connect with Me
-- LinkedIn
-- GitHub
-- 📧 nada.bennour.007@gmail.com
-Always learning, experimenting, and building.## Hi there 👋
+<p align="center">
+  <img src="assets/stack.svg" alt="Tech stack: JavaScript, React, Vite, HTML5, CSS3, PHP, SQL, Supabase, Git, Figma, Blender, Security" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub stats" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/github.svg" alt="GitHub contributions in the last year" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/doomerC?tab=repositories">
+    <img src="assets/projects.svg" alt="Projects: GridUp, miniSOC, magic-items, juan.com" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/doomerC/GridUp"><b>GridUp</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/doomerC/minisoc"><b>miniSOC</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/doomerC/magic-items"><b>magic-items</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/doomerC/juan.com"><b>juan.com</b></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nada-bennour-74b966449/">
+    <img src="assets/footer.svg" alt="Contact Nada Bennour" width="100%">
+  </a>
+</p>
